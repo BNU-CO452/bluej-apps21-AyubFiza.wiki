@@ -71,11 +71,11 @@ Test stage 2 of your app by:-
 
 ![Product Tests]
 
-![](https://github.com/BNU-CO452/bluej-apps21-AyubFiza/blob/master/app213-products/tests/Testing%202.1.png
+![](https://github.com/BNU-CO452/bluej-apps21-AyubFiza/blob/master/app213-products/tests/Testing%202.1.png)
 
-![] (https://github.com/BNU-CO452/bluej-apps21-AyubFiza/blob/master/app213-products/tests/Testing2.2.png
+![] (https://github.com/BNU-CO452/bluej-apps21-AyubFiza/blob/master/app213-products/tests/Testing2.2.png)
 
-![](https://github.com/BNU-CO452/bluej-apps21-AyubFiza/blob/master/app213-products/tests/Testing%202.3.png
+![](https://github.com/BNU-CO452/bluej-apps21-AyubFiza/blob/master/app213-products/tests/Testing%202.3.png)
 
 <em>To be added by the student</em>
 
