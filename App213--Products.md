@@ -13,7 +13,7 @@ The application must simulate the following features
 3. Add any number of new products to a stock list
 6. Print a list of all products and their stock levels   
 
-https://github.com/BNU-CO452/bluej-apps21-AyubFiza/blob/master/app213-products/tests/App213%20Basic%20Requirements.png
+! https://github.com/BNU-CO452/bluej-apps21-AyubFiza/blob/master/app213-products/tests/App213%20Basic%20Requirements.png
 
 ## Main Requirements
 
@@ -24,7 +24,7 @@ https://github.com/BNU-CO452/bluej-apps21-AyubFiza/blob/master/app213-products/t
 3. **Print** a list of products based on part of the product name
 4. **Print** a list of products whose stock levels are low
 
-https://github.com/BNU-CO452/bluej-apps21-AyubFiza/blob/master/app213-products/tests/App%20213%20Main%20Requirements%20123.png
+! https://github.com/BNU-CO452/bluej-apps21-AyubFiza/blob/master/app213-products/tests/App%20213%20Main%20Requirements%20123.png
 
 The program must use an **ArrayList<Product>** so that there is no limit to how many products can be added to stock.
 There must also be a class (StockDemo) whose sole purpose is to demonstrate that the application can meet these requirements.  
@@ -69,9 +69,11 @@ Test stage 2 of your app by:-
 8. List all products that start with a phrase (e.g. "Samsung")
 9. List all products whose stock levels are below a set level
 
-! [Product Tests]((https://github.com/BNU-CO452/bluej-apps21-AyubFiza/blob/master/app213-products/tests/Testing%202.1.png
-https://github.com/BNU-CO452/bluej-apps21-AyubFiza/blob/master/app213-products/tests/Testing2.2.png
-https://github.com/BNU-CO452/bluej-apps21-AyubFiza/blob/master/app213-products/tests/Testing%202.3.png
+! [Product Tests]
+! [](https://github.com/BNU-CO452/bluej-apps21-AyubFiza/blob/master/app213-products/tests/Testing%202.1.png
+! [] (https://github.com/BNU-CO452/bluej-apps21-AyubFiza/blob/master/app213-products/tests/Testing2.2.png
+![](https://github.com/BNU-CO452/bluej-apps21-AyubFiza/blob/master/app213-products/tests/Testing%202.3.png
+
 <em>To be added by the student</em>
 
 [A Link to the Terminal Window Printout of Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-AyubFiza/blob/master/app213-products/tests/Testing%201.txt)
