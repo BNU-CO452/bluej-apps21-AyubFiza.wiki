@@ -13,6 +13,8 @@ The application must simulate the following features
 3. Add any number of new products to a stock list
 6. Print a list of all products and their stock levels   
 
+https://github.com/BNU-CO452/bluej-apps21-AyubFiza/blob/master/app213-products/tests/App213%20Basic%20Requirements.png
+
 ## Main Requirements
 
 1. **Demo** Adding 10 new products to the stock list.
@@ -21,6 +23,8 @@ The application must simulate the following features
 2. **Remove** a product from the stock list based on ID
 3. **Print** a list of products based on part of the product name
 4. **Print** a list of products whose stock levels are low
+
+https://github.com/BNU-CO452/bluej-apps21-AyubFiza/blob/master/app213-products/tests/App%20213%20Main%20Requirements%20123.png
 
 The program must use an **ArrayList<Product>** so that there is no limit to how many products can be added to stock.
 There must also be a class (StockDemo) whose sole purpose is to demonstrate that the application can meet these requirements.  
@@ -49,8 +53,7 @@ Test your app by:-
 11. Print the details of the stock list
 
 *to be replaced by the student*
-![Product Tests]((https://github.com/BNU-CO452/bluej-apps21-AyubFiza/blob/master/app213-products/tests/App213%20Basic%20Requirements.png)     
-((https://github.com/BNU-CO452/bluej-apps21-AyubFiza/blob/master/app213-products/tests/Testing%201.png)
+![Product Tests]((https://github.com/BNU-CO452/bluej-apps21-AyubFiza/blob/master/app213-products/tests/Testing%201.png)
 
 *this image should be replaced by a screen shot taken by the student*
 
@@ -66,10 +69,13 @@ Test stage 2 of your app by:-
 8. List all products that start with a phrase (e.g. "Samsung")
 9. List all products whose stock levels are below a set level
 
+! [Product Tests]((https://github.com/BNU-CO452/bluej-apps21-AyubFiza/blob/master/app213-products/tests/Testing%202.1.png
+https://github.com/BNU-CO452/bluej-apps21-AyubFiza/blob/master/app213-products/tests/Testing2.2.png
+https://github.com/BNU-CO452/bluej-apps21-AyubFiza/blob/master/app213-products/tests/Testing%202.3.png
 <em>To be added by the student</em>
 
-[A Link to the Terminal Window Printout of Tests Stage 1]()
-[A Link to the Terminal Window Printout of Tests Stage 2]()     
+[A Link to the Terminal Window Printout of Tests Stage 1](https://github.com/BNU-CO452/bluej-apps21-AyubFiza/blob/master/app213-products/tests/Testing%201.txt)
+[A Link to the Terminal Window Printout of Tests Stage 2](https://github.com/BNU-CO452/bluej-apps21-AyubFiza/blob/master/app213-products/tests/Testing%202.txt)     
 [A Link to the Terminal Window Printout of Tests Stage 3]()    
 
 ## Evaluation
@@ -77,8 +83,8 @@ A list of 5 possible limitations of its functionality or improvements that could
 
 <em>To be Added by the student</em>
 
-1. Feature/Improvement/Limitation
-2. Feature/Improvement/Limitation
-3. Feature/Improvement/Limitation
-4. Feature/Improvement/Limitation
-5. Feature/Improvement/Limitation
+1. One limitation is that the application is unable to generate a random ID.
+2. An improvement can be a feature displaying the price of the product.
+3. The application does not have a feature to restrict over purchasing products.
+4. The application does not have a feature to automate selling items.
+5. The application is limited to being able to remove one item at a time.
