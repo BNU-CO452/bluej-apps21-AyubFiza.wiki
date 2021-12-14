@@ -2,6 +2,8 @@
 *[IntelliJ Ultimate IDEA IJ-App06-Zuul Project](https://github.com/BNU-CO452/BlueJ-Apps)*
 
 ## Description (10 Marks)
+
+Title - "Dungeon Slayer"
 *The student should write a description of their specific game, including how the game can be won or lost*     
 
 This game is based on the classic console based game  *Colossal Cave Adventure* by Will Crowther (1975) see
